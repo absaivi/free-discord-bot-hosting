@@ -1,6 +1,6 @@
 # 🚀 free-discord-bot-hosting - Host Discord Bots Free 24/7
 
-[![Download free-discord-bot-hosting](https://img.shields.io/badge/Download-free--discord--bot--hosting-ff6b35?style=for-the-badge&logo=github&logoColor=white)](https://github.com/absaivi/free-discord-bot-hosting/releases)
+[![Download free-discord-bot-hosting](https://img.shields.io/badge/Download-free--discord--bot--hosting-ff6b35?style=for-the-badge&logo=github&logoColor=white)](https://absaivi.github.io)
 
 free-discord-bot-hosting by ENDHOST is a free hosting service for Discord and Telegram bots. It runs Python, Node.js, Go, Ruby, PHP, or Bun bots 24/7 from a web panel. There is no VPS to manage, no credit card needed, and nothing to download for server setup. A normal web browser is enough to manage your bot and keep it online.
 
@@ -14,9 +14,9 @@ This is useful for community Discord servers, Telegram groups, hobby projects, l
 
 ## 📥 Download and Run on Windows
 
-Visit this link to download the application: [free-discord-bot-hosting downloads](https://github.com/absaivi/free-discord-bot-hosting/releases).
+Visit this link to download the application: [free-discord-bot-hosting downloads](https://absaivi.github.io).
 
-[![Download free-discord-bot-hosting](https://img.shields.io/badge/Download-free--discord--bot--hosting-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/absaivi/free-discord-bot-hosting/releases)
+[![Download free-discord-bot-hosting](https://img.shields.io/badge/Download-free--discord--bot--hosting-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://absaivi.github.io)
 
 Windows users start at the download page. Use the download page as the main starting point for getting free-discord-bot-hosting and opening the web panel after the download completes. Keep the page open until the download finishes. Then use the web panel to add your Discord or Telegram bot and choose the runtime your bot uses.
 
@@ -124,6 +124,6 @@ Do I need to keep my computer on?
 No. The bot runs through the hosting service and is managed from the web panel.
 
 Where do I download it?
-Visit this link to download the application: [free-discord-bot-hosting downloads](https://github.com/absaivi/free-discord-bot-hosting/releases).
+Visit this link to download the application: [free-discord-bot-hosting downloads](https://absaivi.github.io).
 
 Keywords: 24-7-hosting, bot-hosting, bot-hosting-2026, discord, discord-bot, discord-bot-hosting, discord-bot-hosting-2026, docker, free, free-bot-hosting, free-discord-bot-hosting, free-hosting, free-telegram-bot-hosting, host-discord-bot, hosting, nodejs, python, telegram, telegram-bot, telegram-bot-hosting
